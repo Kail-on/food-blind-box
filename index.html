@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>美食盲盒 - 探索校园美食</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>美食盲盒</h1>
+            <p>探索校园美食，每天都有新发现！</p>
+        </header>
+        
+        <div class="progress-bar">
+            <div class="progress-step active">1</div>
+            <div class="progress-step">2</div>
+            <div class="progress-step">3</div>
+            <div class="progress-step">4</div>
+        </div>
+        
+        <!-- 步骤1：选择校区 -->
+        <div class="step active" id="step-campus">
+            <h2>选择校区</h2>
+            <p>请选择您所在的校区</p>
+            
+            <div class="option-card" data-value="campus-1">
+                <h3>东校区</h3>
+                <p>包含第一、第二、第三饭堂</p>
+            </div>
+            
+            <div class="option-card" data-value="campus-2">
+                <h3>南校区</h3>
+                <p>包含南苑、北苑、西苑饭堂</p>
+            </div>
+            
+            <div class="option-card" data-value="campus-3">
+                <h3>北校区</h3>
+                <p>包含学一、学二、学三饭堂</p>
+            </div>
+            
+            <div class="option-card" data-value="campus-4">
+                <h3>珠海校区</h3>
+                <p>包含荔园、榕园饭堂</p>
+            </div>
+            
+            <button class="btn" id="btn-campus-next">下一步</button>
+        </div>
+        
+        <!-- 步骤2：选择模式 -->
+        <div class="step" id="step-mode">
+            <h2>选择盲盒模式</h2>
+            <p>请选择您想要的美食探索方式</p>
+            
+            <div class="mode-selector">
+                <div class="mode-btn active" data-mode="canteen">饭堂模式</div>
+                <div class="mode-btn" data-mode="floor">楼层模式</div>
+                <div class="mode-btn" data-mode="shop">店铺模式</div>
+                <div class="mode-btn" data-mode="custom">自定义模式</div>
+            </div>
+            
+            <div id="mode-description">
+                <p>随机推荐选定校区任一饭堂的美食</p>
+            </div>
+            
+            <button class="btn" id="btn-mode-next">下一步</button>
+            <button class="btn btn-secondary" id="btn-mode-prev">上一步</button>
+        </div>
+        
+        <!-- 步骤3：根据模式选择具体选项 -->
+        <div class="step" id="step-selection">
+            <h2 id="selection-title">选择饭堂</h2>
+            <p id="selection-description">请选择您想探索的饭堂</p>
+            
+            <div id="selection-options">
+                <!-- 选项会通过JavaScript动态加载 -->
+            </div>
+            
+            <button class="btn" id="btn-selection-next">抽取美食</button>
+            <button class="btn btn-secondary" id="btn-selection-prev">上一步</button>
+        </div>
+        
+        <!-- 步骤4：显示结果 -->
+        <div class="step" id="step-result">
+            <h2>您今天的美食盲盒是</h2>
+            
+            <div class="result-container">
+                <div class="result-image" id="result-image">美食图片</div>
+                <div class="result-content" id="result-food">麻辣香锅</div>
+                <p id="result-location">位于东校区第一饭堂二楼</p>
+                <p id="result-description">香辣可口，多种食材可选，是学生们的最爱</p>
+                
+                <div class="share-buttons">
+                    <button class="btn btn-secondary" id="btn-result-share-wechat">分享微信</button>
+                    <button class="btn btn-secondary" id="btn-result-share-qq">分享QQ</button>
+                </div>
+            </div>
+            
+            <button class="btn" id="btn-result-again">再抽一次</button>
+            <button class="btn btn-secondary" id="btn-result-new">重新开始</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
